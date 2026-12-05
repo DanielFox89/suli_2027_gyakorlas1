@@ -23,5 +23,7 @@ szilva
 dinnye
 ringló
 sárgadinnye
-
+szappan
+sör
+bor
 
