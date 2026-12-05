@@ -23,7 +23,5 @@ szilva
 dinnye
 ringló
 sárgadinnye
-wc papír
-baby törlőkendő
-Szalvéta
-valami
+
+
